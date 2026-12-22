@@ -8,5 +8,5 @@ Method Against a State Physician Registry"
 
 ## Contents
 
-- SAS programs for implementing the algorithm
+- SAS program for implementing the algorithm
 - Supporting analytical results
